@@ -5,4 +5,5 @@
 *.zsh linguist-language=Shell
 *.py linguist-language=python
 vendor/* linguist-vendored
+template/runtime_py/** linguist-vendored=false
 
