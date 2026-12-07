@@ -3,5 +3,6 @@
 *.sh linguist-language=Shell
 *.bash linguist-language=Shell
 *.zsh linguist-language=Shell
+*.py linguist-language=python
 vendor/* linguist-vendored
 
