@@ -25,7 +25,7 @@ sudo dnf install libX11-devel mesa-libGL-devel alsa-lib-devel python3
 ```bash
 sudo pacman -S --needed base-devel libx11 mesa alsa-lib python
 ```
-
+![Main Menu](main_menu.png)
 ---
 
 ## 🚀 Quick Start
