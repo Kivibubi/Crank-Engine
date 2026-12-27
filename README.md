@@ -1,4 +1,4 @@
-![Lisans](https://github.com/Kivibubi/Crank-Engine/blob/main/LICENSE.md)
+![License](https://github.com/Kivibubi/Crank-Engine/blob/main/LICENSE.md)
 
 # Crank Engine
 
