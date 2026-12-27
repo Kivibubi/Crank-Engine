@@ -1,3 +1,5 @@
+|license| |language|
+
 # Crank Engine
 
 Crank Engine is a lightweight, custom C++ game engine built with minimal external dependencies, featuring its own X11 windowing layer, OpenGL renderer, audio system, and Python runtime support.
