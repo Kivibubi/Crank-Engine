@@ -1,6 +1,4 @@
-![Lisans](https://shields.io)
-![Dil](https://shields.io)
-![Durum](https://shields.io)
+![Lisans](https://github.com/Kivibubi/Crank-Engine/blob/main/LICENSE.md)
 
 # Crank Engine
 
