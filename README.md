@@ -1,4 +1,6 @@
-|license|
+![Lisans](https://shields.io)
+![Dil](https://shields.io)
+![Durum](https://shields.io)
 
 # Crank Engine
 
