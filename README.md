@@ -1,4 +1,4 @@
-|license| |language|
+|license|
 
 # Crank Engine
 
